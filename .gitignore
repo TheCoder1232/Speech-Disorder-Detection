@@ -1,0 +1,10 @@
+torgo-dataset/
+
+# Trained model files (too large for git)
+wav2vec2-dysarthria-final/
+wav2vec2-dysarthria-*
+*.safetensors
+*.pt
+
+# System files
+.DS_Store
