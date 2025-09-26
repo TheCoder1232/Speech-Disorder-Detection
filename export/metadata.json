@@ -1,0 +1,12 @@
+{
+  "threshold": 0.3431259095668793,
+  "n_mfcc": 40,
+  "target_frames": 200,
+  "frame_hop": 0.025,
+  "frame_win": 0.025,
+  "input_shape": [
+    200,
+    40,
+    1
+  ]
+}
